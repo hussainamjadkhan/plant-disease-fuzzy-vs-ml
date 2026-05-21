@@ -1,0 +1,217 @@
+{
+  "ml_models": {
+    "Random Forest": {
+      "accuracy": 0.9016,
+      "macro_f1": 0.941
+    },
+    "KNN": {
+      "accuracy": 0.8033,
+      "macro_f1": 0.7521
+    },
+    "XGBoost": {
+      "accuracy": 0.918,
+      "macro_f1": 0.9477
+    }
+  },
+  "fuzzy_system": {
+    "accuracy_all_classes": 0.2459,
+    "macro_f1_all_classes": 0.1432,
+    "accuracy_covered_only": 0.4688,
+    "macro_f1_covered_only": 0.4511,
+    "classes_covered": 6,
+    "total_classes": 17
+  },
+  "per_class_comparison": {
+    "brown-spot": {
+      "n_samples": 8,
+      "ml_accuracy": 1.0,
+      "fuzzy_accuracy": 1.0,
+      "ml_wins": false
+    },
+    "frog-eye-leaf-spot": {
+      "n_samples": 8,
+      "ml_accuracy": 0.875,
+      "fuzzy_accuracy": 0.0,
+      "ml_wins": true
+    },
+    "alternarialeaf-spot": {
+      "n_samples": 8,
+      "ml_accuracy": 0.625,
+      "fuzzy_accuracy": 0.25,
+      "ml_wins": true
+    },
+    "brown-stem-rot": {
+      "n_samples": 4,
+      "ml_accuracy": 1.0,
+      "fuzzy_accuracy": 0.75,
+      "ml_wins": true
+    },
+    "charcoal-rot": {
+      "n_samples": 2,
+      "ml_accuracy": 1.0,
+      "fuzzy_accuracy": 1.0,
+      "ml_wins": false
+    },
+    "downy-mildew": {
+      "n_samples": 2,
+      "ml_accuracy": 1.0,
+      "fuzzy_accuracy": 0.0,
+      "ml_wins": true
+    }
+  },
+  "feature_overlap": {
+    "top_n": 10,
+    "top_ml_features": [
+      "date",
+      "canker-lesion",
+      "leafspot-size",
+      "stem-cankers",
+      "area-damaged",
+      "leafspots-halo",
+      "precip",
+      "fruit-pods",
+      "plant-growth",
+      "fruit-spots"
+    ],
+    "fuzzy_rule_features": [
+      "external-decay",
+      "int-discolor",
+      "leaf-mild",
+      "leafspot-size",
+      "leafspots-halo",
+      "leafspots-marg",
+      "leaves",
+      "mycelium",
+      "precip",
+      "roots",
+      "sclerotia",
+      "seed",
+      "stem",
+      "stem-cankers",
+      "temp"
+    ],
+    "overlap_count": 4,
+    "overlap_features": [
+      "leafspot-size",
+      "stem-cankers",
+      "leafspots-halo",
+      "precip"
+    ],
+    "fuzzy_only": [
+      "external-decay",
+      "int-discolor",
+      "leaf-mild",
+      "leafspots-marg",
+      "leaves",
+      "mycelium",
+      "roots",
+      "sclerotia",
+      "seed",
+      "stem",
+      "temp"
+    ],
+    "ml_only_in_top": [
+      "date",
+      "canker-lesion",
+      "area-damaged",
+      "fruit-pods",
+      "plant-growth",
+      "fruit-spots"
+    ],
+    "fuzzy_feature_ml_ranks": {
+      "external-decay": 18,
+      "int-discolor": 13,
+      "leaf-mild": 17,
+      "leafspot-size": 3,
+      "leafspots-halo": 6,
+      "leafspots-marg": 11,
+      "leaves": 22,
+      "mycelium": 35,
+      "precip": 7,
+      "roots": 16,
+      "sclerotia": 29,
+      "seed": 19,
+      "stem": 15,
+      "stem-cankers": 4,
+      "temp": 12
+    }
+  },
+  "shap_available": true,
+  "shap_importance": {
+    "Random Forest": {
+      "date": 0.015048,
+      "plant-stand": 0.004149,
+      "precip": 0.006961,
+      "temp": 0.005369,
+      "hail": 0.002088,
+      "crop-hist": 0.001437,
+      "area-damaged": 0.004055,
+      "severity": 0.004101,
+      "seed-tmt": 0.001063,
+      "germination": 0.001947,
+      "plant-growth": 0.009429,
+      "leaves": 0.002574,
+      "leafspots-halo": 0.012093,
+      "leafspots-marg": 0.010825,
+      "leafspot-size": 0.01225,
+      "leaf-shread": 0.00264,
+      "leaf-malf": 0.000289,
+      "leaf-mild": 0.002513,
+      "stem": 0.011077,
+      "lodging": 0.000399,
+      "stem-cankers": 0.01274,
+      "canker-lesion": 0.012944,
+      "fruiting-bodies": 0.003954,
+      "external-decay": 0.004845,
+      "mycelium": 3e-06,
+      "int-discolor": 0.006459,
+      "sclerotia": 0.001956,
+      "fruit-pods": 0.008126,
+      "fruit-spots": 0.006356,
+      "seed": 0.005595,
+      "mold-growth": 0.002991,
+      "seed-discolor": 0.001877,
+      "seed-size": 0.00131,
+      "shriveling": 0.000484,
+      "roots": 0.005605
+    },
+    "XGBoost": {
+      "date": 0.205427,
+      "plant-stand": 0.049675,
+      "precip": 0.082996,
+      "temp": 0.066432,
+      "hail": 0.019646,
+      "crop-hist": 0.057154,
+      "area-damaged": 0.069944,
+      "severity": 0.056791,
+      "seed-tmt": 0.040706,
+      "germination": 0.058376,
+      "plant-growth": 0.033802,
+      "leaves": 0.029773,
+      "leafspots-halo": 0.165216,
+      "leafspots-marg": 0.039578,
+      "leafspot-size": 0.109606,
+      "leaf-shread": 0.067384,
+      "leaf-malf": 0.003379,
+      "leaf-mild": 0.048542,
+      "stem": 0.081977,
+      "lodging": 0.001451,
+      "stem-cankers": 0.126851,
+      "canker-lesion": 0.127065,
+      "fruiting-bodies": 0.074772,
+      "external-decay": 0.040988,
+      "mycelium": 0.0,
+      "int-discolor": 0.10142,
+      "sclerotia": 0.0,
+      "fruit-pods": 0.070392,
+      "fruit-spots": 0.040951,
+      "seed": 0.020015,
+      "mold-growth": 0.015341,
+      "seed-discolor": 0.034419,
+      "seed-size": 0.011438,
+      "shriveling": 0.006552,
+      "roots": 0.030553
+    }
+  },
+  "insight": "ML wins on accuracy and coverage. Fuzzy wins on interpretability and zero-data requirement."
+}
